@@ -16,6 +16,11 @@ class Task extends Model
 {
     use HasFactory;
 
+    protected $attributes = [
+        'status' => TaskStatus::Todo->value,
+        'priority' => TaskPriority::Medium->value,
+    ];  
+
     protected function casts(): array
     {
         return [
