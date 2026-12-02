@@ -54,7 +54,7 @@ Priya owns "Website Redesign" and "Mobile App MVP", Rahul owns "Internal HR Port
 php artisan test
 ```
 
-The tests use the `pms_test` database (set in `phpunit.xml`), so they won't wipe the seeded data. There are 40 feature tests: login/logout, project permissions, adding members, creating tasks, status changes, access to other people's tasks and the dashboard numbers.
+The tests use the `pms_test` database (set in `phpunit.xml`), so they won't wipe the seeded data. There are 41 feature tests: login/logout, project permissions, adding members, creating tasks, status changes, access to other people's tasks and the dashboard numbers.
 
 ## Endpoints
 

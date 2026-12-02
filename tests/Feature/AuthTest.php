@@ -44,6 +44,13 @@ class AuthTest extends TestCase
         $this->getJson('/api/dashboard')->assertUnauthorized();
     }
 
+    public function test_browser_request_without_token_gets_json_401(): void
+    {
+        $this->get('/api/projects')
+            ->assertUnauthorized()
+            ->assertJsonPath('success', false);
+    }
+
     public function test_logout_revokes_the_token(): void
     {
         $user = User::factory()->create();
